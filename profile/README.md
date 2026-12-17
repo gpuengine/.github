@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="https://gpuengine.github.io/site/games/city-drive/play/"><img src="site-src/static/media/hero-poster.jpg" width="88%" alt="City Drive, a free WebGPU driving game: a red car crossing a sunny intersection in a procedural city, with a church, signal gantries and towers" /></a>
+  <a href="https://gpuengine.github.io/site/games/city-drive/play/"><img src="https://gpuengine.github.io/site-src/static/media/hero-poster.jpg" width="88%" alt="City Drive, a free WebGPU driving game: a red car crossing a sunny intersection in a procedural city, with a church, signal gantries and towers" /></a>
 </p>
 
 **gpuengine** is a collection of free, open-source **WebGPU** projects at **[gpuengine.github.io](https://gpuengine.github.io/)**. Everything is plain **JavaScript and WGSL** with **nothing to install**: open a link and it runs on your GPU. It includes **wgpu3d**, a one-file **WebGPU 3D library** for scenes with drivable cars and walkable characters, **City Drive**, an **endless procedural open-world driving game**, a **JSON viewer that searches large files with a compute shader**, a **visual CSS editor**, a **WebGPU vs WebGL benchmark**, and a **12-lesson WebGPU tutorial** from your first triangle to shadow mapping.
